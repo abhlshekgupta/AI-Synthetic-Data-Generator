@@ -5,10 +5,11 @@
 This is a AI web application that generates high-quality synthetic datasets for sensitive domains including Healthcare, Finance, and Autonomous Vehicles. **It leverages advanced generative AI models (CTGAN, TVAE, and Statistical Synthesizer) to create realistic synthetic data when real data is scarce or restricted**. 
 
 ---
-<img width="1435" height="647" alt="Screenshot 2025-11-22 172232" src="https://github.com/user-attachments/assets/5e0986bf-6b03-489f-8493-07f0f159056c" />
-<img width="1397" height="669" alt="Screenshot 2025-11-22 172334" src="https://github.com/user-attachments/assets/cd6c2c3b-e069-44de-9e48-285a71033d65" />
+<img width="1847" height="729" alt="Screenshot 2026-07-16 205900" src="https://github.com/user-attachments/assets/69d6d5dc-4681-426b-9355-26f5e989d827" />
+<img width="1554" height="735" alt="Screenshot 2026-07-16 205913" src="https://github.com/user-attachments/assets/17a45b33-d5cc-4b30-b32c-eb93169670b7" />
+<img width="1466" height="807" alt="Screenshot 2026-07-16 205929" src="https://github.com/user-attachments/assets/3ace50f9-2656-4150-8929-95642181b5a0" />
 
-<img width="1208" height="806" alt="Screenshot 2025-11-22 172559" src="https://github.com/user-attachments/assets/a720af30-4ed4-43d6-8d7e-d6238de7d6f1" />
+
 
 
 ---
